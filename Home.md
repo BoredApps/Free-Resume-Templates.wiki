@@ -1,7 +1,7 @@
 ## Free Resume Templates
 
-### [Applicant Tracking Systems ](https://github.com/BoredApps/Free-Resume-Templates/wiki/Resume-Template%E2%80%90-Applicant-Tracking-Systems)
-
+### 1. [Applicant Tracking Systems ](https://github.com/BoredApps/Free-Resume-Templates/wiki/Resume-Template%E2%80%90-Applicant-Tracking-Systems)
+### 2. [STAR Format ](https://github.com/BoredApps/Free-Resume-Templates/wiki/STAR-Resume-Format)
 
 
 ## Feedback

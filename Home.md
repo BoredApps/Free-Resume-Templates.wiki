@@ -15,5 +15,5 @@ Whether you're a fresh graduate or a seasoned professional, spend less time form
 
 
 
-## Connect with Us
+## Feedback
 Is there a particular style or format you're looking for?  Let me know and I'll see if I can create and post it up. feedback@boredapps.ai

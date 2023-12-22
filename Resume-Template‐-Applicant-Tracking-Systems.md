@@ -1,12 +1,12 @@
 Formatting your resume for Applicant Tracking Systems (ATS) is crucial in today's job market. Here's a template you can use as a guideline. Remember, the key to an ATS-friendly resume is simplicity in format, clear section headings, and the use of keywords relevant to the job description.
 
 Formatting Tips:
-•	Use a clean, straightforward font like Arial or Times New Roman.
-•	Use bullet points for clarity.
-•	Keep your font size between 10 and 12 points.
-•	Avoid using tables, columns, or graphics as ATS may not read them correctly.
-•	Use standard section titles like "Work Experience," "Education," and "Skills."
-•	Save your resume in a .docx or .pdf format.
+* Use a clean, straightforward font like Arial or Times New Roman.
+* Use bullet points for clarity.
+* Keep your font size between 10 and 12 points.
+* Avoid using tables, columns, or graphics as ATS may not read them correctly.
+* Use standard section titles like "Work Experience," "Education," and "Skills."
+* Save your resume in a .docx or .pdf format.
 
 Whenever possible, each resume should be tailored to the specific job you're applying for. 
 

@@ -6,5 +6,8 @@ Formatted for today's Applicant Tracking Systems (ATS)
 ### [2. STAR Format ](https://github.com/BoredApps/Free-Resume-Templates/wiki/STAR-Resume-Format)
 This template leverages the STAR method to create impactful and specific descriptions of your experiences, which is especially useful for behavioral interview questions and making your resume stand out to employers.
 
+### [3. Functional Resume](https://github.com/BoredApps/Free-Resume-Templates/wiki/Functional-Resume)
+A functional resume focuses on skills and experience rather than on chronological work history. This resume is useful to those who have had an occasional gap in employment but have consistently improved their skills. 
+
 ## Feedback
 Is there a particular style or format you're looking for?  Let me know and I'll see if I can create and post it up. feedback@boredapps.ai
